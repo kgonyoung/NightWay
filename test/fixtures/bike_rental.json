@@ -1,0 +1,9 @@
+{
+  "updated": "2026-10-08",
+  "stations": [
+    {"id":"a", "name":"Rental", "lat":37.0, "lng":127.001, "racks":0, "available":2, "returnAvailable":true},
+    {"id":"b", "name":"Blocked return", "lat":37.0, "lng":127.002, "racks":10, "available":0, "returnAvailable":false},
+    {"id":"c", "name":"Empty return", "lat":37.0, "lng":127.003, "racks":10, "available":0, "returnAvailable":null},
+    {"id":"far", "name":"Outside area", "lat":38.0, "lng":128.0, "racks":10, "available":2}
+  ]
+}

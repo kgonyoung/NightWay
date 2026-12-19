@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "places": [
+    {
+      "id": "GOYANG_PLACE_ILSANDONG_OFFICE",
+      "name": "일산동구청",
+      "area": "고양시 일산동구",
+      "lat": 37.65888,
+      "lng": 126.77502,
+      "source": "https://www.openstreetmap.org/way/470498017"
+    },
+    {
+      "id": "GOYANG_PLACE_JEONGBALSAN",
+      "name": "정발산역",
+      "area": "고양시 일산동구",
+      "lat": 37.65971,
+      "lng": 126.77325,
+      "source": "https://k-raildex.com/stations/stn-jeongbalsan/"
+    },
+    {
+      "id": "GOYANG_PLACE_MADU",
+      "name": "마두역",
+      "area": "고양시 일산동구",
+      "lat": 37.65219,
+      "lng": 126.77764,
+      "source": "https://k-raildex.com/stations/stn-madu/"
+    },
+    {
+      "id": "GOYANG_PLACE_BAEKSEOK",
+      "name": "백석역",
+      "area": "고양시 일산동구",
+      "lat": 37.64297,
+      "lng": 126.78811,
+      "source": "https://k-raildex.com/stations/stn-baekseok/"
+    },
+    {
+      "id": "GOYANG_PLACE_JUYEOP",
+      "name": "주엽역",
+      "area": "고양시 일산서구",
+      "lat": 37.67014,
+      "lng": 126.76123,
+      "source": "https://k-raildex.com/stations/stn-juyeop/"
+    },
+    {
+      "id": "GOYANG_PLACE_DAEHWA",
+      "name": "대화역",
+      "area": "고양시 일산서구",
+      "lat": 37.67588,
+      "lng": 126.74776,
+      "source": "https://k-raildex.com/stations/stn-daehwa/"
+    },
+    {
+      "id": "GOYANG_PLACE_KINTEX",
+      "name": "킨텍스역",
+      "area": "고양시 일산서구",
+      "lat": 37.66532,
+      "lng": 126.74843,
+      "source": "https://k-raildex.com/stations/stn-kintex/"
+    },
+    {
+      "id": "GOYANG_PLACE_ILSAN",
+      "name": "일산역",
+      "area": "고양시 일산서구",
+      "lat": 37.68223,
+      "lng": 126.76952,
+      "source": "https://k-raildex.com/stations/stn-ilsan/"
+    }
+  ]
+}

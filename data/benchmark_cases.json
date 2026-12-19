@@ -1,0 +1,8 @@
+{
+  "description": "Official static night-bus graph; offline algorithm comparison, not live arrival advice",
+  "cases": [
+    {"id":"hongdae_to_seoul_station","start":"SEOUL_STOP_113000414","end":"SEOUL_STOP_101000028","budget":40000,"maxWalk":30},
+    {"id":"below_bus_fare","start":"SEOUL_STOP_113000414","end":"SEOUL_STOP_101000028","budget":2499,"maxWalk":30},
+    {"id":"empty_trip","start":"SEOUL_STOP_113000414","end":"SEOUL_STOP_113000414","budget":0,"maxWalk":0}
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "requests": [
+    {
+      "from": "N13_07",
+      "to": "nbus_stop",
+      "mode": "walk"
+    },
+    {
+      "from": "N13_07",
+      "to": "ST-1661",
+      "mode": "walk"
+    },
+    {
+      "from": "ST-1661",
+      "to": "ST-102",
+      "mode": "bike"
+    },
+    {
+      "from": "ST-102",
+      "to": "nbus_stop",
+      "mode": "walk"
+    },
+    {
+      "from": "N37_13",
+      "to": "N37_01",
+      "mode": "taxi"
+    },
+    {
+      "from": "N13_07",
+      "to": "N37_01",
+      "mode": "taxi"
+    }
+  ]
+}

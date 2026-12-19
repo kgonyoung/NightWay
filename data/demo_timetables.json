@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "synthetic": true,
+  "source": "synthetic_test_timetable",
+  "serviceDayStartHour": 18,
+  "description": "계산 검증용 가상 운행표. 서울 버스의 실제 첫차·막차·배차 자료가 아님. 노선 기점 출발 기준, 24:00은 운행일 다음날 00:00.",
+  "services": [
+    {"routeId":"N13","firstDeparture":"24:00","lastDeparture":"29:00","headwayMinutes":20},
+    {"routeId":"N16","firstDeparture":"24:00","lastDeparture":"29:00","headwayMinutes":20},
+    {"routeId":"N26","firstDeparture":"24:00","lastDeparture":"29:00","headwayMinutes":20},
+    {"routeId":"N37","firstDeparture":"24:00","lastDeparture":"29:00","headwayMinutes":20},
+    {"routeId":"N61","firstDeparture":"24:00","lastDeparture":"29:00","headwayMinutes":20},
+    {"routeId":"DEMO_GWANGJIN_SINCHON","firstDeparture":"24:00","lastDeparture":"29:00","headwayMinutes":20}
+  ]
+}

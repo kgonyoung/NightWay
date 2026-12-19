@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "model": "official-route-service-window",
+  "source": "서울특별시 올빼미버스 운행노선 현황",
+  "sourceUrl": "https://news.seoul.go.kr/traffic/archives/27974",
+  "sourceUpdatedAt": "2026-03-20",
+  "retrievedAt": "2026-11-26",
+  "advisoryOnly": true,
+  "directionSpecific": false,
+  "exactDepartures": false,
+  "calendar": {
+    "serviceDays": "daily",
+    "overallStart": "23:00",
+    "overallEnd": "06:00"
+  },
+  "fare": { "adultCardWon": 2500 },
+  "note": "노선 단위 첫차·막차와 배차간격 범위입니다. 방향별 정류소 출발시각이나 실시간 도착정보가 아니므로 대기시간 계산에는 사용하지 않습니다.",
+  "services": [
+    {"routeName":"N13","routeId":"SEOUL_ROUTE_100100593","terminals":["상계동","장지동"],"vehicles":12,"routeDistanceKm":74.5,"headwayMinMinutes":20,"headwayMaxMinutes":30,"firstDeparture":"23:30","lastDeparture":"03:40"},
+    {"routeName":"N15","routeId":"SEOUL_ROUTE_100100610","terminals":["우이동","사당역"],"vehicles":13,"routeDistanceKm":76.0,"headwayMinMinutes":15,"headwayMaxMinutes":30,"firstDeparture":"23:30","lastDeparture":"03:30"},
+    {"routeName":"N16","routeId":"SEOUL_ROUTE_100100592","terminals":["도봉산","온수동"],"vehicles":12,"routeDistanceKm":76.1,"headwayMinMinutes":20,"headwayMaxMinutes":30,"firstDeparture":"23:50","lastDeparture":"03:45"},
+    {"routeName":"N26","routeId":"SEOUL_ROUTE_100100586","terminals":["방화동","신내동"],"vehicles":10,"routeDistanceKm":72.3,"headwayMinMinutes":20,"headwayMaxMinutes":25,"firstDeparture":"00:00","lastDeparture":"03:25"},
+    {"routeName":"N30","routeId":"SEOUL_ROUTE_100100591","terminals":["강일동","서울역"],"vehicles":4,"routeDistanceKm":45.5,"headwayMinMinutes":30,"headwayMaxMinutes":35,"firstDeparture":"23:10","lastDeparture":"03:50"},
+    {"routeName":"N31","routeId":"SEOUL_ROUTE_104000011","terminals":["강일동","정릉동"],"vehicles":8,"routeDistanceKm":73.7,"headwayMinMinutes":35,"headwayMaxMinutes":40,"firstDeparture":"23:30","lastDeparture":"03:50"},
+    {"routeName":"N37","routeId":"SEOUL_ROUTE_100100585","terminals":["장지동","진관동"],"vehicles":8,"routeDistanceKm":69.0,"headwayMinMinutes":25,"headwayMaxMinutes":30,"firstDeparture":"00:00","lastDeparture":"03:10"},
+    {"routeName":"N51","routeId":"SEOUL_ROUTE_117000002","terminals":["시흥동","하계동"],"vehicles":8,"routeDistanceKm":77.4,"headwayMinMinutes":30,"headwayMaxMinutes":30,"firstDeparture":"23:40","lastDeparture":"03:45"},
+    {"routeName":"N61","routeId":"SEOUL_ROUTE_100100589","terminals":["신정동","상계동"],"vehicles":16,"routeDistanceKm":90.0,"headwayMinMinutes":10,"headwayMaxMinutes":30,"firstDeparture":"23:40","lastDeparture":"04:10"},
+    {"routeName":"N62","routeId":"SEOUL_ROUTE_100100588","terminals":["신정동","면목동"],"vehicles":12,"routeDistanceKm":72.3,"headwayMinMinutes":15,"headwayMaxMinutes":20,"firstDeparture":"23:40","lastDeparture":"03:10"},
+    {"routeName":"N64","routeId":"SEOUL_ROUTE_115000010","terminals":["개화동","염곡동"],"vehicles":8,"routeDistanceKm":70.3,"headwayMinMinutes":30,"headwayMaxMinutes":35,"firstDeparture":"23:40","lastDeparture":"03:15"},
+    {"routeName":"N72","routeId":"SEOUL_ROUTE_111000017","terminals":["수색동","신내동"],"vehicles":9,"routeDistanceKm":70.0,"headwayMinMinutes":30,"headwayMaxMinutes":40,"firstDeparture":"23:30","lastDeparture":"03:45"},
+    {"routeName":"N73","routeId":"SEOUL_ROUTE_123000013","terminals":["구산동","장지동"],"vehicles":8,"routeDistanceKm":76.0,"headwayMinMinutes":35,"headwayMaxMinutes":35,"firstDeparture":"23:30","lastDeparture":"03:35"},
+    {"routeName":"N75","routeId":"SEOUL_ROUTE_111000016","terminals":["진관동","신림동"],"vehicles":12,"routeDistanceKm":88.2,"headwayMinMinutes":25,"headwayMaxMinutes":30,"firstDeparture":"23:30","lastDeparture":"03:50"}
+  ]
+}

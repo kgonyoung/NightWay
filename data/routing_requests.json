@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "requests": [
+    {
+      "from": "N13_07",
+      "to": "nbus_stop",
+      "mode": "walk"
+    },
+    {
+      "from": "nbus_stop",
+      "to": "N13_07",
+      "mode": "walk"
+    },
+    {
+      "from": "N13_07",
+      "to": "ST-1661",
+      "mode": "walk"
+    },
+    {
+      "from": "ST-1661",
+      "to": "N13_07",
+      "mode": "walk"
+    },
+    {
+      "from": "ST-1661",
+      "to": "ST-102",
+      "mode": "bike"
+    },
+    {
+      "from": "ST-102",
+      "to": "ST-1661",
+      "mode": "bike"
+    },
+    {
+      "from": "ST-102",
+      "to": "nbus_stop",
+      "mode": "walk"
+    },
+    {
+      "from": "nbus_stop",
+      "to": "ST-102",
+      "mode": "walk"
+    },
+    {
+      "from": "N37_13",
+      "to": "N37_01",
+      "mode": "taxi"
+    },
+    {
+      "from": "N37_01",
+      "to": "N37_13",
+      "mode": "taxi"
+    },
+    {
+      "from": "N13_07",
+      "to": "N37_01",
+      "mode": "taxi"
+    },
+    {
+      "from": "N37_01",
+      "to": "N13_07",
+      "mode": "taxi"
+    }
+  ]
+}
